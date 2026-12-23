@@ -28,7 +28,7 @@ Open `config.js`, paste the link between the quotes on the `csvUrl` line, and se
 
 ```js
 useSheet: true,
-csvUrl: "https://docs.google.com/spreadsheets/d/e/....../pub?gid=0&single=true&output=csv",
+csvUrl: "",
 ```
 
 `useSheet: false` shows the sample games instead, without losing your link.
